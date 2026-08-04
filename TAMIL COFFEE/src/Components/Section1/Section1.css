@@ -17,7 +17,7 @@
 
 .hero-content {
     flex: 1;
-    max-width: 550px;
+    max-width: 800px;
 }
 
 .hero-subtitle {
@@ -107,17 +107,16 @@
 
 .hero-image-container {
     position: relative;
-    width: 500px;
-    height: 400px;
+    width: 600px;
+    height: 500px;
     border-radius: 12px;
 }
 
 .hero-image {
-    width: 100%;
+    width: 120%;
     height: 100%;
     object-fit: cover;
     border-radius: 12px;
-    transition: opacity 0.5s ease-in-out;
 }
 
 .slider-nav-buttons {

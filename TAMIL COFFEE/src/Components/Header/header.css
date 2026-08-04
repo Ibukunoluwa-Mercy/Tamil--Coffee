@@ -22,7 +22,7 @@
 	justify-content: space-around;
 	align-items: center;
 	gap: 10px;
-	animation: scroll 7s linear infinite;
+	animation: scroll 30s linear infinite;
 	margin: 0 auto;
 }
 
