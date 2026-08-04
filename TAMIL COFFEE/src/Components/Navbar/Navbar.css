@@ -1,0 +1,29 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: #0B0908;
+}
+
+
+.logo {
+    display: flex;
+}
+
+.logo-text h3 {
+    display: grid;
+    font-size: 23px;
+    font-weight: 600;
+    font-family: "Cormorant Garamond", serif;
+    color: #F2F2F2;
+}
+
+.logo-text h3 span {
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #997A4E;
+}

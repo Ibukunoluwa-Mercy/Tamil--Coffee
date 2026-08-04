@@ -1,0 +1,150 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.hero-container {
+    background-color: #0b0907;
+    color: #ffffff;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 10px;
+    font-family: 'Inter', sans-serif;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-subtitle {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #AA8756;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+
+.hero-title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 61px;
+    font-weight: 400;
+}
+
+.hero-title span {
+    color:#AA8756;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.hero-desc {
+    color: #a09a93;
+    font-size: 15px;
+    line-height: 1.6;
+    font-family: "Inter", sans-serif;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.btn-primary {
+    font-family: "Inter", sans-serif;
+    background-color: #c49a65;
+    color: #111;
+    border: none;
+    padding: 14px 28px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.btn-secondary {
+    font-family: "Inter", sans-serif;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #c49a65;
+    padding: 14px 28px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;    
+}
+
+.btn-secondary:hover {
+    background-color:#C89F65;
+    color: black;
+}
+
+.hero-footer {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 13px;
+    color: #a09a93;
+}
+
+.progress-bar-container {
+    width: 120px;
+    height: 2px;
+    background-color: #222;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: #c49a65;
+}
+
+.hero-image-container {
+    position: relative;
+    width: 500px;
+    height: 400px;
+    border-radius: 12px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.slider-nav-buttons {
+    position: absolute;
+    bottom: 3px;
+    right: 20px;
+    display: flex;
+    gap: 8px;
+}
+
+.nav-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #0A0807;
+    border: 1px solid #22201F;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.nav-btn:hover {
+    background:  #c49a65;
+    border: none;
+    color: black;
+    font-size: 15px;
+}
