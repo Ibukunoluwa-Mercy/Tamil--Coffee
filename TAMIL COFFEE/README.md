@@ -1,16 +1,23 @@
-# React + Vite
+ Tamil Nadu-Based Coffee Co. Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the official repository for the Tamil Nadu-Based Coffee Co. website. This project showcases our premium, hand-picked coffee beans that bring the authentic taste of South India with global standards to true connoisseurs.
 
-Currently, two official plugins are available:
+ ☕ About The Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Our website highlights our journey of honoring century-old South Indian filter coffee traditions while introducing Single Origin coffees that rival the world's best. We collaborate directly with small-holder estate owners in Valparai, the Nilgiris, and Shevaroys to ensure fair pay and sustainable practices.
 
-## React Compiler
+   Key Features & Highlights
+* Premium Quality & Expert Roasting: Sourced from the world's finest coffee regions and slowly roasted in small batches to unlock complex flavor profiles like chocolate, spices, and bright citrus.
+* Sustainable & Direct Trade: Ethically sourced with care for people and the planet, cutting out middlemen to pay our growers up to 50% above fair-trade prices.
+* Shade-Grown Heritage: Beans grow slowly under a canopy of native forest trees in the misty peaks of the Western Ghats, developing complex, naturally sweet flavors.
+* Eco-Friendly Packaging: Packaged in plastic-free, compostable bags that block light and moisture to lock in absolute freshness.
+* Fast Delivery: Fresh coffee delivered straight from our facility to your door.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ 🚀 Sections Included
+1. Hero Section: Introduces our premium collection with interactive product displays and quick calls to action ("Shop Collection" & "Learn More").
+2. Our Story: Details our heritage brewing South Indian traditions with modern standards, featuring insights from our Master Roaster & Founder.
+3. Why Choose Us: Outlines our core pillars—Shade-Grown sourcing, Artisanal Micro-Roasting, 100% Direct Trade, and Eco-Fresh Valve Bags.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ 🛠️ Built With
+* React
+* Modern CSS / Tailwind CSS
