@@ -5,6 +5,8 @@
 }
 
 .story-section {
+	border-top: 2px solid #171412;
+	border-bottom: 2px solid #171412;
 	background-color: #13100E;
 	color: #d1c7bd;
 	padding: 80px 20px;
@@ -18,8 +20,9 @@
 	width: 100%;
 	display: grid;
 	grid-template-columns: 1.2fr 1fr;
-	gap: 40px; 
+	gap: 40px;
 	align-items: center;
+	margin-bottom: 40px;
 }
 
 .story-tag {
@@ -78,7 +81,8 @@
 
 .founder-company {
 	font-size: 13px;
-	font-weight: 400;;
+	font-weight: 400;
+	;
 	font-family: "Inter", sans-serif;
 	color: #C89F65;
 }
@@ -86,6 +90,7 @@
 .story-image-content {
 	position: relative;
 	height: 500px;
+	margin-bottom: 20px;
 }
 
 .image-large {
