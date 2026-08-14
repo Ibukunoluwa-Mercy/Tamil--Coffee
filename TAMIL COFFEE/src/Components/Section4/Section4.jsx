@@ -36,7 +36,6 @@ const Section4 = () => {
           <span className="why-tag">WHY CHOOSE US</span>
           <h2 className="why-title">Cultivating Excellence, From Farm To Cup</h2>
         </div>
-
         <div className="why-grid">
           {features.map((item, index) => (
             <div className="why-card" key={index}>
@@ -48,12 +47,10 @@ const Section4 = () => {
             </div>
           ))}
         </div>
-
       </div>
     </section>
 
-		</>
-	)
-}
+</>
+	)}
 
 export default Section4
