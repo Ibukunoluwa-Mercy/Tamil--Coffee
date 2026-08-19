@@ -1,5 +1,6 @@
 import React from 'react'
 import './Section5.css'
+import { useState } from 'react'
 import Coffee1 from '../../assets/colombia.png'
 import Coffee2 from '../../assets/supremo.png'
 import Coffee3 from '../../assets/houseblend.png'
@@ -23,128 +24,165 @@ const products = [
     category: "SINGLE ORIGIN",
     title: "Ethiopia Yirgacheffe",
     notes: "Floral • Citrus • Bright",
-    price: "$18.00",
+    price: 18.00,
     image: Coffee1
   },
   {
     id: 2,
-    title1: "SINGLE ORIGIN",
-    title2: "Colombia Supremo",
+    category: "SINGLE ORIGIN",
+    title: "Colombia Supremo",
     notes: "Caramel • Nutty • Smooth",
-    price: "$17.00",
+    price: 17.00,
     image: Coffee2
   },
   {
     id: 3,
-    title1: "BLEND",
-    title2: "House Blend",
+    category: "BLEND",
+    title: "House Blend",
     notes: "Chocolate • Balanced • Rich",
-    price: "$16.00",
+    price: 16.00,
     image: Coffee3
   },
   {
     id: 4,
-    title1: "DECAF",
-    title2: "Swiss Water Decaf",
+    category: "DECAF",
+    title: "Swiss Water Decaf",
     notes: "Mellow • Clean • Smooth",
-    price: "$17.00",
+    price: 17.00,
     image: Coffee4
   },
   {
     id: 5,
-    title1: "SINGLE ORIGIN",
-    title2: "Nilgiri Hills Premium",
+    category: "SINGLE ORIGIN",
+    title: "Nilgiri Hills Premium",
     notes: "Cardamom • Floral • Smooth",
-    price: "$19.00",
+    price: 19.00,
     image: Coffee5
   },
   {
     id: 6,
-    title1: "SIGNATURE BLEND",
-    title2: "South Indian Filter Blend",
+    category: "SIGNATURE BLEND",
+    title: "South Indian Filter Blend",
     notes: "Chicory • Strong • Velvety",
-    price: "$16.50",
+    price: 16.50,
     image: Coffee6
   },
   {
     id: 7,
-    title1: "INSTANT MIX",
-    title2: "Classic Coffee Mix",
+    category: "INSTANT MIX",
+    title: "Classic Coffee Mix",
     notes: "Creamy • Sweet • Roasted",
-    price: "$14.00",
+    price: 14.00,
     image: Coffee7
   },
   {
     id: 8,
-    title1: "SINGLE ORIGIN",
-    title2: "Valparai Estate Dark",
+    category: "SINGLE ORIGIN",
+    title: "Valparai Estate Dark",
     notes: "Dark Chocolate • Bold • Full-bodied",
-    price: "$20.00",
+    price: 20.00,
         image: Coffee8
   },
   {
     id: 9,
-    title1: "SINGLE ORIGIN",
-    title2: "Mysore Nuggets Extra Bold",
+    category: "SINGLE ORIGIN",
+    title: "Mysore Nuggets Extra Bold",
     notes: "Caramel • Citrus • Spiced",
-    price: "$21.00",
+    price: 21.00,
         image: Coffee9
   },
   {
     id: 10,
-    title1: "SINGLE ORIGIN",
-    title2: "Malabar Monsoon AA",
+    category: "SINGLE ORIGIN",
+    title: "Malabar Monsoon AA",
     notes: "Earthy • Spicy • Low Acid",
-    price: "$18.50",
+    price: 18.50,
         image: Coffee10
   },
   {
     id: 11,
-    title1: "ORGANIC",
-    title2: "Araku Valley Organic",
+    category: "ORGANIC",
+    title: "Araku Valley Organic",
     notes: "Chocolate • Honey • Rich",
-    price: "$22.00",
+    price: 22.00,
         image: Coffee11
   },
   {
     id: 12,
-    title1: "SIGNATURE BLEND",
-    title2: "Shevaroys Golden Roast",
+    category: "SIGNATURE BLEND",
+    title: "Shevaroys Golden Roast",
     notes: "Nutty • Sweet • Smooth",
-    price: "$17.50",
+    price: 17.50,
         image: Coffee12
   },
   {
     id: 13,
-    title1: "ESPRESSO",
-    title2: "Anamalai Espresso Blend",
+    category: "ESPRESSO",
+    title: "Anamalai Espresso Blend",
     notes: "Dark Cocoa • Creamy • Bold",
-    price: "$19.50",
+    price: 19.50,
         image: Coffee13
   },
   {
     id: 14,
-    title1: "FLAVORED",
-    title2: "Cardamom Infused Coffee",
+    category: "FLAVORED",
+    title: "Cardamom Infused Coffee",
     notes: "Spiced • Sweet • Aromatic",
-    price: "$16.00",
+    price: 16.00,
         image: Coffee14
   },
   {
     id: 15,
-    title1: "PEABERRY",
-    title2: "Coorg Peaberry Special",
+    category: "PEABERRY",
+    title: "Coorg Peaberry Special",
     notes: "Fruity • Balanced • Bright",
-    price: "$20.50",
+    price: 20.50,
         image: Coffee14
   },
 ]
+
+function ProductCard({ category, title, notes, price, image }) {
+  const [isAdded, setIsAdded] = useState(false);
+
+  const handleAddToCart = () => {
+    setIsAdded(true);
+    setTimeout(() => setIsAdded(false), 1500);
+  };
+
+  return (
+    <div className="product-card">
+      {image ? (
+        <div className="image-container">
+          <img src={image} alt={title} />
+        </div>
+      ) : (
+        <div className="image-placeholder"></div>
+      )}
+      
+      <div className="card-content">
+        <span className="product-category">{category}</span>
+        <h3 className="product-title">{title}</h3>
+        <p className="product-notes">{notes}</p>
+        
+        <div className="card-footer">
+          <span className="product-price">${price.toFixed(2)}</span>
+          <button 
+            className={`add-button ${isAdded ? 'added' : ''}`} 
+            onClick={handleAddToCart}
+          >
+            {isAdded ? '✓' : '+'}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 const Section5 = () => {
   return (
     <>
       <section className='section5'>
-        <div className='sub-section5'>
+<div className="app-container">
           <div className='collection'>
             <span>OUR COLLECTION</span>
             <h2>Exceptional Coffees, Extraordinary Moments</h2>
@@ -152,15 +190,19 @@ const Section5 = () => {
             <a href="#">VIEW ALL COFFEES</a>
           </div>
 
-          <div className='card-section5'>
-
-          </div>
-
-
-
-
-
-        </div>
+      <div className="product-grid">
+        {products.map((product) => (
+          <ProductCard 
+            key={product.id}
+            category={product.category}
+            title={product.title}
+            notes={product.notes}
+            price={product.price}
+            image={product.image}
+          />
+        ))}
+      </div>
+    </div>
       </section>
     </>
   )
