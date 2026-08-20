@@ -16,6 +16,7 @@ import Coffee12 from '../../assets/shevaroys.jpg'
 import Coffee13 from '../../assets/anamalai.jpg'
 import Coffee14 from '../../assets/cardamon.png'
 import Coffee15 from '../../assets/coorg.jpg'
+import { useCart } from '../../Context/CartContext';
 
 
 const products = [
@@ -81,7 +82,7 @@ const products = [
     title: "Valparai Estate Dark",
     notes: "Dark Chocolate • Bold • Full-bodied",
     price: 20.00,
-        image: Coffee8
+    image: Coffee8
   },
   {
     id: 9,
@@ -89,7 +90,7 @@ const products = [
     title: "Mysore Nuggets Extra Bold",
     notes: "Caramel • Citrus • Spiced",
     price: 21.00,
-        image: Coffee9
+    image: Coffee9
   },
   {
     id: 10,
@@ -97,7 +98,7 @@ const products = [
     title: "Malabar Monsoon AA",
     notes: "Earthy • Spicy • Low Acid",
     price: 18.50,
-        image: Coffee10
+    image: Coffee10
   },
   {
     id: 11,
@@ -105,7 +106,7 @@ const products = [
     title: "Araku Valley Organic",
     notes: "Chocolate • Honey • Rich",
     price: 22.00,
-        image: Coffee11
+    image: Coffee11
   },
   {
     id: 12,
@@ -113,7 +114,7 @@ const products = [
     title: "Shevaroys Golden Roast",
     notes: "Nutty • Sweet • Smooth",
     price: 17.50,
-        image: Coffee12
+    image: Coffee12
   },
   {
     id: 13,
@@ -121,7 +122,7 @@ const products = [
     title: "Anamalai Espresso Blend",
     notes: "Dark Cocoa • Creamy • Bold",
     price: 19.50,
-        image: Coffee13
+    image: Coffee13
   },
   {
     id: 14,
@@ -129,7 +130,7 @@ const products = [
     title: "Cardamom Infused Coffee",
     notes: "Spiced • Sweet • Aromatic",
     price: 16.00,
-        image: Coffee14
+    image: Coffee14
   },
   {
     id: 15,
@@ -137,16 +138,22 @@ const products = [
     title: "Coorg Peaberry Special",
     notes: "Fruity • Balanced • Bright",
     price: 20.50,
-        image: Coffee14
+    image: Coffee14
   },
 ]
 
 function ProductCard({ category, title, notes, price, image }) {
   const [isAdded, setIsAdded] = useState(false);
 
+  const { addToCart } = useCart();
+
   const handleAddToCart = () => {
     setIsAdded(true);
-    setTimeout(() => setIsAdded(false), 1500);
+    addToCart(title);
+    setTimeout(() => {
+      setIsAdded(false);
+    }, 1500);
+
   };
 
   return (
@@ -158,19 +165,19 @@ function ProductCard({ category, title, notes, price, image }) {
       ) : (
         <div className="image-placeholder"></div>
       )}
-      
+
       <div className="card-content">
         <span className="product-category">{category}</span>
         <h3 className="product-title">{title}</h3>
         <p className="product-notes">{notes}</p>
-        
+
         <div className="card-footer">
           <span className="product-price">${price.toFixed(2)}</span>
-          <button 
-            className={`add-button ${isAdded ? 'added' : ''}`} 
+          <button
+            className={`add-button `}
             onClick={handleAddToCart}
           >
-            {isAdded ? '✓' : '+'}
+            {'+'}
           </button>
         </div>
       </div>
@@ -182,7 +189,7 @@ const Section5 = () => {
   return (
     <>
       <section className='section5'>
-<div className="app-container">
+        <div className="app-container">
           <div className='collection'>
             <span>OUR COLLECTION</span>
             <h2>Exceptional Coffees, Extraordinary Moments</h2>
@@ -190,19 +197,19 @@ const Section5 = () => {
             <a href="#">VIEW ALL COFFEES</a>
           </div>
 
-      <div className="product-grid">
-        {products.map((product) => (
-          <ProductCard 
-            key={product.id}
-            category={product.category}
-            title={product.title}
-            notes={product.notes}
-            price={product.price}
-            image={product.image}
-          />
-        ))}
-      </div>
-    </div>
+          <div className="product-grid">
+            {products.map((product) => (
+              <ProductCard
+                key={product.id}
+                category={product.category}
+                title={product.title}
+                notes={product.notes}
+                price={product.price}
+                image={product.image}
+              />
+            ))}
+          </div>
+        </div>
       </section>
     </>
   )

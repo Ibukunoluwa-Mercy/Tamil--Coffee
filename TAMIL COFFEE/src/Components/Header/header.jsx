@@ -1,7 +1,9 @@
 import React from 'react'
 import './header.css'
+import { useCart } from '../../Context/CartContext'
 
 const Header = () => {
+	const { cartCount } = useCart()
 	return (
 		<>
 				<div className='header-general'>
@@ -30,7 +32,7 @@ const Header = () => {
 
 						<div className='sub-header-two'><a href="#">
 							<div><i class="fa-solid fa-bag-shopping"></i></div>
-							<div>Cart(0)</div>
+							<div>Cart({cartCount})</div>
 						</a></div>
 
 					</div>

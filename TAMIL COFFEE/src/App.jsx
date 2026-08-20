@@ -6,19 +6,25 @@ import Section2 from './Components/Section2/Section2'
 import Section3 from './Components/Section3/Section3'
 import Section4 from './Components/Section4/Section4'
 import Section5 from './Components/Section5/Section5'
+import { CartProvider } from './Context/CartContext' 
+import { ToastContainer } from 'react-toastify'
+import 'react-toastify/dist/ReactToastify.css'
 
 const App = () => {
   return (
-    <>
-      <Header />
-      <Navbar />
-      <Section1 />
-      <Section2 />
-      <Section3 />
-      <Section4 />
-      <Section5 />
-
-    </>
+    <CartProvider>
+      <>
+        <Header />
+        <Navbar />
+        <Section1 />
+        <Section2 />
+        <Section3 />
+        <Section4 />
+        <Section5 />
+        
+        <ToastContainer />
+      </>
+    </CartProvider>
   )
 }
 export default App
