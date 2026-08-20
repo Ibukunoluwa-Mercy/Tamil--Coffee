@@ -4,22 +4,26 @@ import { toast } from 'react-toastify';
 const CartContext = createContext();
 
 export function CartProvider({ children }) {
-    const [cartCount, setCartCount] = useState(2);
+    const [cartCount, setCartCount] = useState(0);
 
     const addToCart = (coffeeName) => {
         setCartCount(prevCount => prevCount + 1);
 
         toast.success(`Added ${coffeeName} to your cart!`, {
             position: "bottom-right",
-            autoClose: 3000,
-            hideProgressBar: false,
+            autoClose: 2000,
+            hideProgressBar: true,
             closeOnClick: true,
             pauseOnHover: true,
             draggable: true,
+            icon: false,
             style: {
-                backgroundColor: '#1c1815',
-                color: '#ffffff',
-                border: '1px solid #c5a059',
+                backgroundColor: '#13100E',
+                color: '#ECEBEB',
+                border: '2px solid #c49a65',
+                whiteSpace: 'nowrap',
+                fontSize: '14px',
+                fontWeight: '600',
             },
         });
     };

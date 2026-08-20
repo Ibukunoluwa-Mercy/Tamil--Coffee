@@ -22,7 +22,11 @@ const App = () => {
         <Section4 />
         <Section5 />
         
-        <ToastContainer />
+        <ToastContainer 
+  hideProgressBar={true} 
+  position="bottom-right" 
+  autoClose={3000} 
+/>
       </>
     </CartProvider>
   )
