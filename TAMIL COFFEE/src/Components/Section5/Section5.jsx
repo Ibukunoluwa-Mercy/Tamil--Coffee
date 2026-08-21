@@ -16,6 +16,7 @@ import Coffee12 from '../../assets/shevaroys.jpg'
 import Coffee13 from '../../assets/anamalai.jpg'
 import Coffee14 from '../../assets/cardamon.png'
 import Coffee15 from '../../assets/coorg.jpg'
+import Leaf from '../../assets/leaf.svg'
 import { useCart } from '../../Context/CartContext';
 
 
@@ -190,12 +191,15 @@ const Section5 = () => {
     <>
       <section className='section5'>
         <div className="app-container">
-          <div className='collection'>
+<div className='collection-grid'>
+            <div className='collection'>
             <span>OUR COLLECTION</span>
             <h2>Exceptional Coffees, Extraordinary Moments</h2>
             <p>Explore our handpicked selection of premium coffees, crafted for true connoisseurs.</p>
             <a href="#">VIEW ALL COFFEES</a>
           </div>
+          <div className='collection-image'><img src={Leaf} alt="Leaf" /></div>
+</div>
 
           <div className="product-grid">
             {products.map((product) => (

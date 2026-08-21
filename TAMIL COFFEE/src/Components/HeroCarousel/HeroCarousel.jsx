@@ -1,9 +1,8 @@
 import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, Pagination, EffectFade } from 'swiper/modules';
+import { Autoplay} from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/pagination';
-import 'swiper/css/effect-fade';
 import './HeroCarousel.css'
 import FooterCarousel1 from '../../assets/footer-carousel1.jpg'
 import FooterCarousel2 from '../../assets/footer-carousel2.jpg'
@@ -13,35 +12,33 @@ const HeroCarousel = () => {
     const slides = [
         {
             id: 1,
-            tag: "AFFOGATOS & FRAPPÉS",
-            title: "Indulgent Coffee Treats",
-            description: "Decadent single origin pours paired with premium vanilla bean ice cream and fine spices.",
+            tag: "SIGNATURE COLD BREW",
+            title: "Slow Dripped, Cold Steeped",
+            description: "Steeped for 18 hours in mountain water to extract natural cacao tones and zero bitterness.",
             image: FooterCarousel1
         },
         {
             id: 2,
-            tag: "SIGNATURE COLD BREW",
-            title: "Slow Dripped, Cold Steeped",
-            description: "Steeped for 18 hours in mountain water to extract natural cacao tones and zero bitterness.",
+            tag: "SICED LATTES",
+            title: "Velvety Espresso, Chilled Milk",
+            description: "Our double-shot house espresso combined with fresh chilled dairy or organic oat milk over crystal ice.",
             image:FooterCarousel2
         },
                 {
             id: 2,
-            tag: "SIGNATURE COLD BREW",
-            title: "Slow Dripped, Cold Steeped",
-            description: "Steeped for 18 hours in mountain water to extract natural cacao tones and zero bitterness.",
+            tag: "AFFOGATOS & FRAPPÉS",
+            title: "Indulgent Coffee Treats",
+            description: "Decadent single origin pours paired with premium vanilla bean ice cream and fine spices.",
             image:FooterCarousel3
         }
     ];
-
     return (
         <div className="hero-carousel-container">
             <Swiper
-                modules={[Autoplay, Pagination, EffectFade]}
-                effect={'fade'} 
-                autoplay={{ delay: 5000, disableOnInteraction: false }}
-                pagination={{ clickable: true }}
+                modules={[Autoplay]}
+                autoplay={{ delay: 3000, disableOnInteraction: false }}
                 loop={true}
+                speed={800}
                 className="mySwiper"
             >
                 {slides.map((slide) => (

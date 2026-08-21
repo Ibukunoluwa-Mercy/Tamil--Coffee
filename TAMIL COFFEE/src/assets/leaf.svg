@@ -1,0 +1,9 @@
+<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.75" class="leaf-svg" xmlns="http://www.w3.org/2000/svg">
+            <path d="M100,180 C95,140 70,120 60,90 C50,60 70,40 100,20 C130,40 150,60 140,90 C130,120 105,140 100,180 Z"></path>
+            <path d="M100,180 L100,20"></path>
+            <path d="M100,150 C85,135 80,120 70,115"></path>
+            <path d="M100,130 C115,115 120,100 130,95"></path>
+            <path d="M100,110 C85,95 80,80 70,75"></path>
+            <path d="M100,90 C115,75 120,60 130,55"></path>
+            <path d="M100,70 C88,58 84,48 76,44"></path>
+          </svg>

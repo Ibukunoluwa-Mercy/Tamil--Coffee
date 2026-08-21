@@ -42,22 +42,23 @@
 }
 
 .slide-tag {
-    font-size: 0.85rem;
+    font-size: 12px;
     letter-spacing: 2px;
-    color: #c5a059;
+    color: #C89F65;
     font-weight: 600;
     margin-bottom: 10px;
-    display: block;
 }
 
 .slide-title {
-    font-size: 2.5rem;
-    font-weight: 700;
+    font-size: 51.2px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
     margin-bottom: 15px;
 }
 
 .slide-description {
-    font-size: 1rem;
+    font-size: 16.8px;
+    font-weight: 600;
     line-height: 1.5;
     color: #e0e0e0;
 }
