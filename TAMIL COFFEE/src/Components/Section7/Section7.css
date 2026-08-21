@@ -53,6 +53,8 @@
 }
 
 .section7-icon{
+	display: flex;
+	gap: 5px;
 	color: #C89F65;
 	font-size: 22px;
 	margin: 10px;

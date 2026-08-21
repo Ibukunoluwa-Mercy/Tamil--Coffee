@@ -14,11 +14,11 @@ const Section7 = () => {
 					<div className='section7-flex'>
 						<div className='section7-flex-one'>
 							<div className='section7-icon'>
-								<i class="fa-solid fa-star"></i>
-								<i class="fa-solid fa-star"></i>
-								<i class="fa-solid fa-star"></i>
-								<i class="fa-solid fa-star"></i>
-								<i class="fa-solid fa-star"></i>
+								<div><i class="fa-solid fa-star"></i></div>
+								<div><i class="fa-solid fa-star"></i></div>
+								<div><i class="fa-solid fa-star"></i></div>
+								<div><i class="fa-solid fa-star"></i></div>
+								<div><i class="fa-solid fa-star"></i></div>
 							</div>
 							<p className='section7-p'>"The South Indian Filter Blend brought back childhood memories of Chennai
 								mornings. The aroma is heavenly and the Chicory ratio is absolutely perfect
