@@ -67,6 +67,38 @@
 	font-family: "Inter", sans-serif;
 	font-style: italic;
 	line-height: 1.5;
-	/* width: 116%; */
 	text-align: start;
+}
+
+.sub-section7-grid-one{
+	display: flex;
+	gap: 10px;
+}
+
+
+.div-am{
+	border-radius: 50%;
+	padding: 10px;
+	background-color: #1B1714;
+	font-size: 15px;
+	font-weight: 600;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 45px;
+	height: 45px;
+	color: #C8964F;
+	border: 1px solid #C8964F;
+}
+
+.sub-section7-grid-two h4{
+	color: #1B1714;
+	font-size: 15.2px;
+	font-weight: 600;
+}
+
+.sub-section7-grid-two p{
+	font-size: 13px;
+	font-weight: 400;
+	color: 	#6E6459;
 }
