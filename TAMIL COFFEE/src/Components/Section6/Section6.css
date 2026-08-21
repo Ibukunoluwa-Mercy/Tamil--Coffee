@@ -3,3 +3,128 @@
 	margin: 0px;
 	box-sizing: border-box;
 }
+
+.section6 {
+	background-color: #0B0908;
+	padding: 80px 20px;
+	width: 100%;
+}
+
+.container-goods {
+	max-width: 1350px;
+	margin: 0 auto;
+	display: grid;
+	gap: 30px;
+	gap: 60px;
+	align-items: start;
+}
+
+.good-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap: 24px;
+}
+
+.good-card {
+	width: 100%;
+	border: 2px solid #F9F8F4;
+	background-color: #EAE6DB;
+	border-radius: 12px;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	cursor: pointer;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.good-image-container {
+	width: 100%;
+	height: 240px;
+	background-color: #ede6dc;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 30px
+}
+
+.good-image-container img {
+	max-height: 100%;
+	max-width: 100%;
+	object-fit: contain;
+}
+
+.image-placeholder {
+	height: 40px;
+}
+
+.card-content {
+	padding: 24px;
+	background-color: #FFFFFF;
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+.good-category{
+		font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 1.2px;
+	font-family: 'Inter', sans-serif;
+	color: #b8863b;
+	margin-bottom: 8px;
+}
+
+.good-title {
+	font-size: 20.8px;
+	font-family: "Cormorant Garamond", serif;
+	font-weight: 500;
+	color: #1B1714;
+}
+
+.good-notes {
+	font-size: 12.8px;
+	font-weight: 400;
+	font-family: "Inter", sans-serif;
+	color: #6E6459;
+	line-height: 1.4;
+}
+
+.card-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 20px;
+}
+
+.good-price {
+	font-family: "Inter", sans-serif;
+	font-size: 17.6px;
+	font-weight: 600;
+	color: #1B1714;
+}
+
+.add-button {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	padding: 5px;
+	background-color: #C89F65;
+	color: #0B0908;
+	border: none;
+	font-size: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+
+.add-button:hover {
+	background-color: #0B0908;
+	color: #FFFFFF;
+}
+
+.add-button:active {
+	transform: scale(0.92);
+}

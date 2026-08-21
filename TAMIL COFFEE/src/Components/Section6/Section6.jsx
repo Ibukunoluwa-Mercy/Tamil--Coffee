@@ -143,24 +143,25 @@ const Section6 = () => {
 	return (
 		<>
 			<section className='section6'>
-				<div className='sub-section6'>
-					<span>THE ICE MENU</span>
-					<h2>Chill Out With Our Premium Ice Coffee Range</h2>
-				</div>
+				<div className='container-goods'>
+					<div className='sub-section6'>
+						<span>THE ICE MENU</span>
+						<h2>Chill Out With Our Premium Ice Coffee Range</h2>
+					</div>
 
-				<div className="good-grid">
-					{goods.map((good) => (
-						<ProductCard
-							key={good.id}
-							category={good.category}
-							title={good.title}
-							notes={good.notes}
-							price={good.price}
-							image={good.image}
-						/>
-					))}
+					<div className="good-grid">
+						{goods.map((good) => (
+							<ProductCard
+								key={good.id}
+								category={good.category}
+								title={good.title}
+								notes={good.notes}
+								price={good.price}
+								image={good.image}
+							/>
+						))}
+					</div>
 				</div>
-
 			</section>
 
 
