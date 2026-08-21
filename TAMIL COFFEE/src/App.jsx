@@ -7,6 +7,7 @@ import Section3 from './Components/Section3/Section3'
 import Section4 from './Components/Section4/Section4'
 import Section5 from './Components/Section5/Section5'
 import HeroCarousel from './Components/HeroCarousel/HeroCarousel'
+import Section6 from './Components/Section6/Section6'
 import { CartProvider } from './Context/CartContext' 
 import { ToastContainer } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
@@ -23,6 +24,7 @@ const App = () => {
         <Section4 />
         <Section5 />
         <HeroCarousel/>
+        <Section6/>
         
         <ToastContainer 
   hideProgressBar={true} 
