@@ -5,10 +5,8 @@ const CartContext = createContext();
 
 export function CartProvider({ children }) {
     const [cartCount, setCartCount] = useState(0);
-
     const addToCart = (coffeeName) => {
         setCartCount(prevCount => prevCount + 1);
-
         toast.success(`Added ${coffeeName} to your cart!`, {
             position: "bottom-right",
             autoClose: 2000,

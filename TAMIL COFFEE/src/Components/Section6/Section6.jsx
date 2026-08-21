@@ -98,18 +98,14 @@ const goods = [
 
 function ProductCard({ category, title, notes, price, image }) {
 	const [isAdded, setIsAdded] = useState(false);
-
 	const { addToCart } = useCart();
-
 	const handleAddToCart = () => {
 		setIsAdded(true);
 		addToCart(title);
 		setTimeout(() => {
 			setIsAdded(false);
 		}, 1500);
-
 	};
-
 	return (
 		<div className="good-card">
 			{image ? (
@@ -119,12 +115,10 @@ function ProductCard({ category, title, notes, price, image }) {
 			) : (
 				<div className="image-placeholder"></div>
 			)}
-
-			<div className="card-content">
+			<div className="good-card-content">
 				<span className="good-category">{category}</span>
 				<h3 className="good-title">{title}</h3>
 				<p className="good-notes">{notes}</p>
-
 				<div className="card-footer">
 					<span className="good-price">${price.toFixed(2)}</span>
 					<button
@@ -138,17 +132,15 @@ function ProductCard({ category, title, notes, price, image }) {
 		</div>
 	);
 }
-
 const Section6 = () => {
 	return (
 		<>
 			<section className='section6'>
 				<div className='container-goods'>
 					<div className='sub-section6'>
-						<span>THE ICE MENU</span>
+						<h4>THE ICE MENU</h4>
 						<h2>Chill Out With Our Premium Ice Coffee Range</h2>
 					</div>
-
 					<div className="good-grid">
 						{goods.map((good) => (
 							<ProductCard
@@ -163,10 +155,6 @@ const Section6 = () => {
 					</div>
 				</div>
 			</section>
-
-
-
-
 		</>
 	)
 }
