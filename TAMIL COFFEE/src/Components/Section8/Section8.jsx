@@ -46,7 +46,6 @@ const Section8 = () => {
 						</p>
 						<button className='faq-support-btn'>CONTACT SUPPORT</button>
 					</div>
-
 					<div className="faq-wrapper">
 						{faqs.map((faq, index) => (
 							<div
